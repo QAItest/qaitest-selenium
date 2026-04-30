@@ -1,0 +1,51 @@
+[
+  {
+    "uri": "tests/features/example/TEST-301.feature",
+    "id": "example-selenium-workflow-in-python",
+    "keyword": "Feature",
+    "name": "Example Selenium workflow in Python",
+    "line": 1,
+    "tags": [
+      { "name": "@TEST-301", "line": 1 },
+      { "name": "@python", "line": 1 },
+      { "name": "@env_ui", "line": 1 }
+    ],
+    "elements": [
+      {
+        "id": "example-selenium-workflow-in-python;open-the-selenium-example-page-in-python",
+        "keyword": "Scenario",
+        "name": "Open the Selenium example page in Python",
+        "line": 4,
+        "type": "scenario",
+        "tags": [
+          { "name": "@TEST-301", "line": 1 },
+          { "name": "@python", "line": 1 },
+          { "name": "@env_ui", "line": 1 }
+        ],
+        "steps": [
+          {
+            "keyword": "Given ",
+            "name": "an example browser context is initialized in Python",
+            "line": 5,
+            "match": { "location": "tests/steps/example/test_example_steps.py:10" },
+            "result": { "status": "passed", "duration": 12000000 }
+          },
+          {
+            "keyword": "When ",
+            "name": "the user opens the Selenium example page in Python",
+            "line": 6,
+            "match": { "location": "tests/steps/example/test_example_steps.py:15" },
+            "result": { "status": "passed", "duration": 165000000 }
+          },
+          {
+            "keyword": "Then ",
+            "name": "the Python Selenium example should pass",
+            "line": 7,
+            "match": { "location": "tests/steps/example/test_example_steps.py:21" },
+            "result": { "status": "passed", "duration": 22000000 }
+          }
+        ]
+      }
+    ]
+  }
+]

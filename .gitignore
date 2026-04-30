@@ -1,6 +1,8 @@
 ﻿node_modules/
 reports/*
 !reports/.gitkeep
+!reports/*.json
+!reports/README.md
 reports/test-results/
 reports/downloads/
 reports/screenshots/

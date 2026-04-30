@@ -1,0 +1,33 @@
+{
+  "created": 1777536600.0,
+  "duration": 2.814,
+  "exitcode": 0,
+  "root": "python",
+  "environment": {
+    "python_version": "3.12.3",
+    "platform": "linux",
+    "selenium_version": "4.41.0"
+  },
+  "summary": {
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "total": 1,
+    "collected": 1
+  },
+  "tests": [
+    {
+      "nodeid": "tests/steps/example/test_example_steps.py::test_open_the_selenium_example_page_in_python",
+      "lineno": 1,
+      "outcome": "passed",
+      "keywords": [
+        "TEST-301",
+        "python",
+        "env_ui"
+      ],
+      "setup": { "duration": 0.421, "outcome": "passed" },
+      "call": { "duration": 2.101, "outcome": "passed" },
+      "teardown": { "duration": 0.292, "outcome": "passed" }
+    }
+  ]
+}

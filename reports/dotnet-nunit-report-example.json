@@ -1,0 +1,40 @@
+{
+  "test-run": {
+    "id": "2",
+    "result": "Failed",
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "inconclusive": 0,
+    "skipped": 0,
+    "asserts": 1,
+    "duration": 4.125,
+    "start-time": "2026-04-30T08:30:00Z",
+    "end-time": "2026-04-30T08:30:04Z"
+  },
+  "test-suite": {
+    "type": "TestFixture",
+    "name": "QAItest.Selenium.DotNet.Tests.Specs.ExampleSeleniumTests",
+    "fullname": "QAItest.Selenium.DotNet.Tests.Specs.ExampleSeleniumTests",
+    "result": "Failed",
+    "duration": 4.125,
+    "properties": {
+      "language": "dotnet",
+      "browser": "chrome",
+      "testKey": "TEST-501"
+    },
+    "test-case": [
+      {
+        "name": "TestExampleWorkflow",
+        "fullname": "QAItest.Selenium.DotNet.Tests.Specs.ExampleSeleniumTests.TestExampleWorkflow",
+        "result": "Failed",
+        "duration": 4.125,
+        "assertions": 1,
+        "failure": {
+          "message": "Unexpected Selenium example page state.",
+          "stack-trace": "at QAItest.Selenium.DotNet.Tests.Steps.ExampleSteps.ExpectExamplePageAsync(...)"
+        }
+      }
+    ]
+  }
+}

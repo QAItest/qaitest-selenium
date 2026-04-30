@@ -185,6 +185,16 @@ Generic CI templates are available in [CI](C:/Users/g.prospa/Documents/Team_Soft
 - [CI/gitlab-ci.yml](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/CI/gitlab-ci.yml)
 - [CI/Jenkinsfile](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/CI/Jenkinsfile)
 
+## Report examples
+
+Generic JSON report examples are available in [reports](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/reports):
+- [reports/cucumber-report-example.json](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/reports/cucumber-report-example.json:1)
+- [reports/javascript-mocha-report-example.json](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/reports/javascript-mocha-report-example.json:1)
+- [reports/typescript-mocha-report-example.json](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/reports/typescript-mocha-report-example.json:1)
+- [reports/python-pytest-report-example.json](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/reports/python-pytest-report-example.json:1)
+- [reports/java-junit-report-example.json](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/reports/java-junit-report-example.json:1)
+- [reports/dotnet-nunit-report-example.json](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/reports/dotnet-nunit-report-example.json:1)
+
 ## License
 
 This project uses the MIT license in [LICENSE](C:/Users/g.prospa/Documents/Team_Software/QA/5-PROJ/qaitest-selenium/LICENSE:1).

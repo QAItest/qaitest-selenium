@@ -1,0 +1,35 @@
+{
+  "testrun": {
+    "name": "Surefire suite",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "time": 3.672,
+    "timestamp": "2026-04-30T08:20:00Z"
+  },
+  "testsuite": {
+    "name": "com.qaitest.selenium.tests.ExampleSeleniumTest",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "time": 3.672,
+    "properties": {
+      "language": "java",
+      "browser": "chrome",
+      "testKey": "TEST-401"
+    },
+    "testcases": [
+      {
+        "name": "testExampleWorkflow",
+        "classname": "com.qaitest.selenium.tests.ExampleSeleniumTest",
+        "time": 3.672,
+        "status": "passed",
+        "system-out": [
+          "Opened Selenium example page successfully."
+        ]
+      }
+    ]
+  }
+}

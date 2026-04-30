@@ -1,0 +1,48 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-04-30T08:00:00.000Z",
+    "end": "2026-04-30T08:00:03.421Z",
+    "duration": 3421
+  },
+  "results": [
+    {
+      "uuid": "suite-javascript-001",
+      "title": "TEST-101 example workflow",
+      "fullFile": "javascript/tests/specs/example.spec.js",
+      "file": "tests/specs/example.spec.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [
+        {
+          "title": "opens the Selenium example page",
+          "fullTitle": "TEST-101 example workflow opens the Selenium example page",
+          "file": "tests/specs/example.spec.js",
+          "duration": 2987,
+          "currentRetry": 0,
+          "speed": "fast",
+          "err": {},
+          "state": "passed",
+          "pass": true,
+          "fail": false,
+          "pending": false,
+          "context": "{ \"testKey\": \"TEST-101\", \"language\": \"javascript\", \"browser\": \"chrome\" }"
+        }
+      ],
+      "passes": [
+        "TEST-101 example workflow opens the Selenium example page"
+      ],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 2987,
+      "root": false,
+      "rootEmpty": false,
+      "_timeout": 120000
+    }
+  ]
+}

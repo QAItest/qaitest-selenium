@@ -1,0 +1,49 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-04-30T08:10:00.000Z",
+    "end": "2026-04-30T08:10:04.118Z",
+    "duration": 4118
+  },
+  "results": [
+    {
+      "uuid": "suite-typescript-001",
+      "title": "TEST-201 example workflow",
+      "fullFile": "typescript/dist/tests/specs/example.spec.js",
+      "file": "dist/tests/specs/example.spec.js",
+      "tests": [
+        {
+          "title": "opens the Selenium example page",
+          "fullTitle": "TEST-201 example workflow opens the Selenium example page",
+          "file": "dist/tests/specs/example.spec.js",
+          "duration": 3664,
+          "currentRetry": 0,
+          "speed": "slow",
+          "err": {
+            "message": "Unexpected heading: Error",
+            "stack": "Error: Unexpected heading: Error\n    at expectSeleniumExample (...)"
+          },
+          "state": "failed",
+          "pass": false,
+          "fail": true,
+          "pending": false,
+          "context": "{ \"testKey\": \"TEST-201\", \"language\": \"typescript\", \"browser\": \"chrome\" }"
+        }
+      ],
+      "passes": [],
+      "failures": [
+        "TEST-201 example workflow opens the Selenium example page"
+      ],
+      "pending": [],
+      "skipped": [],
+      "duration": 3664,
+      "root": false,
+      "rootEmpty": false,
+      "_timeout": 120000
+    }
+  ]
+}
