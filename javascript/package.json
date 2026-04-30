@@ -1,0 +1,17 @@
+{
+  "name": "qaitest-selenium-javascript",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JavaScript Selenium starter with BDD-friendly structure.",
+  "scripts": {
+    "test-bdd": "mocha \"tests/specs/**/*.spec.js\" --timeout 120000",
+    "test-parallel": "mocha \"tests/specs/**/*.spec.js\" --timeout 120000 --parallel --retries 1",
+    "test-debug": "mocha \"tests/specs/**/*.spec.js\" --timeout 0"
+  },
+  "dependencies": {
+    "selenium-webdriver": "4.41.0"
+  },
+  "devDependencies": {
+    "mocha": "11.7.5"
+  }
+}

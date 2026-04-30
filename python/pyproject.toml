@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qaitest-selenium-python"
+version = "0.1.0"
+description = "Python Selenium starter with pytest and pytest-bdd."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "QAItest" }]
+dependencies = [
+  "selenium>=4.41.0",
+  "pytest>=8.0.0",
+  "pytest-bdd>=8.1.0",
+  "PyYAML>=6.0",
+  "requests>=2.31.0"
+]
+
+[project.scripts]
+selenium-bdd = "tests.run_bdd:main"
+selenium-export = "utils.export_test_xray:main"
+selenium-import = "utils.import_test_xray:main"
+selenium-sanitize = "utils.gherkin_sanitizer:main"
+
+[tool.setuptools.packages.find]
+include = ["tests", "tests.*", "utils", "utils.*"]
